@@ -1,0 +1,12 @@
+{
+  "core": {
+    "enabled": true,
+    "settings": {}
+  },
+  "test": {
+    "enabled": true,
+    "settings": {
+      "greeting": "Hello from kk-backend!"
+    }
+  }
+}
